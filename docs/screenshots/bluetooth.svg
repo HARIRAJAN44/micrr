@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740">
+  <rect width="360" height="740" rx="36" fill="#0A0C0F" stroke="#1F242E" stroke-width="2"/>
+  <!-- Header -->
+  <rect x="20" y="34" width="36" height="36" rx="10" fill="#111419" stroke="#1F242E"/>
+  <text x="38" y="57" text-anchor="middle" fill="#F3F5F8" font-family="system-ui, sans-serif" font-size="16">←</text>
+  <text x="180" y="57" text-anchor="middle" fill="#F3F5F8" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Audio Output</text>
+  <rect x="304" y="34" width="36" height="36" rx="10" fill="#111419" stroke="#1F242E"/>
+  <text x="322" y="57" text-anchor="middle" fill="#949CA8" font-family="system-ui, sans-serif" font-size="15">↻</text>
+  <line x1="0" y1="84" x2="360" y2="84" stroke="#161A22"/>
+  <!-- Currently Selected -->
+  <rect x="20" y="106" width="320" height="86" rx="10" fill="#111419" stroke="#1F242E"/>
+  <text x="36" y="128" fill="#5C6472" font-family="system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2">CURRENTLY SELECTED</text>
+  <text x="36" y="153" fill="#F3F5F8" font-family="system-ui, sans-serif" font-size="17" font-weight="600">JBL Flip 6</text>
+  <text x="36" y="174" fill="#949CA8" font-family="system-ui, sans-serif" font-size="12.5">Bluetooth speaker active</text>
+  <!-- Connected BT -->
+  <text x="22" y="228" fill="#5C6472" font-family="system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2">CONNECTED BLUETOOTH SPEAKERS</text>
+  <rect x="20" y="240" width="320" height="66" rx="10" fill="#141F33" stroke="#1F242E"/>
+  <rect x="34" y="255" width="36" height="36" rx="9" fill="#121927" stroke="#4F8BFF"/>
+  <text x="82" y="270" fill="#F3F5F8" font-family="system-ui, sans-serif" font-size="14.5" font-weight="500">JBL Flip 6</text>
+  <text x="82" y="288" fill="#949CA8" font-family="monospace" font-size="10">BT A2DP · </text>
+  <text x="148" y="288" fill="#30D158" font-family="system-ui, sans-serif" font-size="11.5">Connected</text>
+  <circle cx="316" cy="273" r="12" fill="#111419" stroke="#4F8BFF"/>
+  <text x="316" y="277" text-anchor="middle" fill="#4F8BFF" font-family="system-ui, sans-serif" font-size="12">✓</text>
+  <!-- Other System Routes -->
+  <text x="22" y="342" fill="#5C6472" font-family="system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2">OTHER SYSTEM ROUTES</text>
+  <rect x="20" y="354" width="320" height="66" rx="10" fill="#111419" stroke="#1F242E"/>
+  <rect x="34" y="369" width="36" height="36" rx="9" fill="#111419" stroke="#1F242E"/>
+  <text x="82" y="384" fill="#F3F5F8" font-family="system-ui, sans-serif" font-size="14.5" font-weight="500">Phone Speaker</text>
+  <text x="82" y="402" fill="#949CA8" font-family="monospace" font-size="10">INTERNAL · </text>
+  <text x="148" y="402" fill="#30D158" font-family="system-ui, sans-serif" font-size="11.5">Connected</text>
+  <!-- Open Settings -->
+  <rect x="20" y="446" width="320" height="46" rx="10" fill="#111419" stroke="#1F242E"/>
+  <text x="180" y="474" text-anchor="middle" fill="#4F8BFF" font-family="system-ui, sans-serif" font-size="13.5" font-weight="500">Open System Bluetooth Settings</text>
+</svg>
+

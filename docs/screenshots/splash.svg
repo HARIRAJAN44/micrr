@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740">
+  <defs>
+    <linearGradient id="bgGlow" x1="0.5" y1="0.1" x2="0.5" y2="0.7">
+      <stop offset="0%" stop-color="#4F8BFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0A0C0F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="740" rx="36" fill="#0A0C0F" stroke="#1F242E" stroke-width="2"/>
+  <rect width="360" height="740" rx="36" fill="url(#bgGlow)"/>
+  <!-- Waveform bars -->
+  <g fill="#4F8BFF">
+    <rect x="124" y="314" width="4" height="16" rx="2"/>
+    <rect x="133" y="308" width="4" height="28" rx="2"/>
+    <rect x="142" y="298" width="4" height="48" rx="2"/>
+    <rect x="151" y="304" width="4" height="36" rx="2"/>
+    <rect x="160" y="294" width="4" height="56" rx="2"/>
+    <rect x="169" y="302" width="4" height="40" rx="2"/>
+    <rect x="178" y="310" width="4" height="24" rx="2"/>
+    <rect x="187" y="296" width="4" height="52" rx="2"/>
+    <rect x="196" y="306" width="4" height="32" rx="2"/>
+    <rect x="205" y="312" width="4" height="20" rx="2"/>
+    <rect x="214" y="301" width="4" height="42" rx="2"/>
+    <rect x="223" y="311" width="4" height="22" rx="2"/>
+  </g>
+  <text x="180" y="395" text-anchor="middle" fill="#F3F5F8" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="9">MICER</text>
+  <text x="180" y="422" text-anchor="middle" fill="#949CA8" font-family="monospace" font-size="10" letter-spacing="2.5">LIVE WIRELESS MICROPHONE</text>
+  <text x="180" y="685" text-anchor="middle" fill="#5C6472" font-family="monospace" font-size="9.5" letter-spacing="1.8">MADE WITH PASSION BY HARIRAJAN</text>
+</svg>
+

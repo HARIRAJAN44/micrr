@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="740" viewBox="0 0 360 740">
+  <rect width="360" height="740" rx="36" fill="#0A0C0F" stroke="#1F242E" stroke-width="2"/>
+  <!-- Header -->
+  <text x="24" y="54" fill="#F3F5F8" font-family="system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="3">MICER</text>
+  <rect x="108" y="37" width="62" height="22" rx="11" fill="#111419" stroke="#1F242E"/>
+  <circle cx="120" cy="48" r="3" fill="#FF453A"/>
+  <text x="129" y="52" fill="#FF453A" font-family="monospace" font-size="10" font-weight="600">LIVE</text>
+  <rect x="300" y="31" width="36" height="36" rx="10" fill="#111419" stroke="#1F242E"/>
+  <circle cx="318" cy="49" r="6" fill="none" stroke="#949CA8" stroke-width="1.6"/>
+  <!-- Telemetry -->
+  <text x="180" y="114" text-anchor="middle" fill="#5C6472" font-family="monospace" font-size="10.5" letter-spacing="1.4">BUFFER ~20 ms</text>
+  <!-- 24-bar visualizer -->
+  <g fill="#4F8BFF">
+    <rect x="44" y="160" width="5" height="14" rx="2.5" fill="#3461C2"/>
+    <rect x="56" y="152" width="5" height="30" rx="2.5"/>
+    <rect x="68" y="144" width="5" height="46" rx="2.5"/>
+    <rect x="80" y="156" width="5" height="22" rx="2.5" fill="#3461C2"/>
+    <rect x="92" y="140" width="5" height="54" rx="2.5"/>
+    <rect x="104" y="148" width="5" height="38" rx="2.5"/>
+    <rect x="116" y="136" width="5" height="62" rx="2.5"/>
+    <rect x="128" y="146" width="5" height="42" rx="2.5"/>
+    <rect x="140" y="154" width="5" height="26" rx="2.5" fill="#3461C2"/>
+    <rect x="152" y="138" width="5" height="58" rx="2.5"/>
+    <rect x="164" y="144" width="5" height="46" rx="2.5"/>
+    <rect x="176" y="134" width="5" height="66" rx="2.5"/>
+    <rect x="188" y="142" width="5" height="50" rx="2.5"/>
+    <rect x="200" y="150" width="5" height="34" rx="2.5"/>
+    <rect x="212" y="140" width="5" height="54" rx="2.5"/>
+    <rect x="224" y="152" width="5" height="30" rx="2.5"/>
+    <rect x="236" y="146" width="5" height="42" rx="2.5"/>
+    <rect x="248" y="158" width="5" height="18" rx="2.5" fill="#3461C2"/>
+    <rect x="260" y="148" width="5" height="38" rx="2.5"/>
+    <rect x="272" y="154" width="5" height="26" rx="2.5" fill="#3461C2"/>
+    <rect x="284" y="159" width="5" height="16" rx="2.5" fill="#3461C2"/>
+    <rect x="296" y="161" width="5" height="12" rx="2.5" fill="#3461C2"/>
+    <rect x="308" y="163" width="5" height="8" rx="2.5" fill="#3461C2"/>
+  </g>
+  <!-- dBFS meter -->
+  <rect x="44" y="216" width="206" height="3" rx="1.5" fill="#1F242E"/>
+  <rect x="44" y="216" width="132" height="3" rx="1.5" fill="#4F8BFF"/>
+  <text x="316" y="221" text-anchor="end" fill="#949CA8" font-family="monospace" font-size="10">-14.2 dBFS</text>
+  <!-- Mic Button -->
+  <circle cx="180" cy="336" r="76" fill="none" stroke="#4F8BFF" stroke-width="1.2" stroke-opacity="0.35"/>
+  <circle cx="180" cy="336" r="64" fill="#121927" stroke="#4F8BFF" stroke-width="1.8"/>
+  <rect x="168" y="324" width="24" height="24" rx="4" fill="#4F8BFF"/>
+  <text x="180" y="432" text-anchor="middle" fill="#4F8BFF" font-family="monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">STOP MICROPHONE</text>
+  <!-- Speaker Route Card -->
+  <rect x="20" y="476" width="320" height="58" rx="10" fill="#111419" stroke="#1F242E"/>
+  <rect x="32" y="489" width="32" height="32" rx="8" fill="#17243B"/>
+  <text x="74" y="501" fill="#5C6472" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2">OUTPUT SPEAKER</text>
+  <text x="74" y="518" fill="#F3F5F8" font-family="system-ui, sans-serif" font-size="13.5" font-weight="500">JBL Flip 6</text>
+  <text x="316" y="510" text-anchor="end" fill="#4F8BFF" font-family="system-ui, sans-serif" font-size="12.5" font-weight="500">Change ›</text>
+  <!-- Controls Panel -->
+  <rect x="20" y="546" width="320" height="168" rx="10" fill="#111419" stroke="#1F242E"/>
+  <text x="34" y="570" fill="#5C6472" font-family="system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2">APP OUTPUT GAIN</text>
+  <text x="324" y="570" text-anchor="end" fill="#949CA8" font-family="monospace" font-size="11">100%</text>
+  <rect x="34" y="582" width="34" height="34" rx="8" fill="#111419" stroke="#1F242E"/>
+  <rect x="80" y="597" width="244" height="4" rx="2" fill="#1F242E"/>
+  <rect x="80" y="597" width="122" height="4" rx="2" fill="#4F8BFF"/>
+  <circle cx="202" cy="599" r="8" fill="#F3F5F8" stroke="#4F8BFF" stroke-width="2"/>
+  <line x1="34" y1="628" x2="324" y2="628" stroke="#161A22"/>
+  <text x="34" y="652" fill="#F3F5F8" font-family="system-ui, sans-serif" font-size="13.5" font-weight="500">Noise Cancellation</text>
+  <rect x="286" y="638" width="38" height="20" rx="10" fill="#4F8BFF"/>
+  <circle cx="314" cy="648" r="8" fill="#F3F5F8"/>
+  <text x="34" y="688" fill="#F3F5F8" font-family="system-ui, sans-serif" font-size="13.5" font-weight="500">Voice Enhancement</text>
+  <rect x="286" y="674" width="38" height="20" rx="10" fill="#4F8BFF"/>
+  <circle cx="314" cy="684" r="8" fill="#F3F5F8"/>
+</svg>
+
